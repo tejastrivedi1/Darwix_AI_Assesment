@@ -114,7 +114,3 @@ Returns:
 
 ## License
 MIT License
-
----
-
-For environment variables, troubleshooting, CI/CD, JWT sample generation, or further details, see comments in the code, `.env.example`, or additional developer documentation.
